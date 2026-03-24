@@ -1,0 +1,33 @@
+/* rtl.css */
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Sidebar */
+body.rtl .layout-menu {
+    left: auto !important;
+    right: 0 !important;
+}
+
+/* Page content */
+body.rtl .layout-page {
+    margin-left: 0 !important;
+    margin-right: 260px !important; /* Adjust according to sidebar width */
+}
+
+/* Navbar */
+body.rtl .layout-navbar {
+    left: auto !important;
+    right: 0 !important;
+}
+
+/* Dropdowns and menus */
+body.rtl .dropdown-menu {
+    text-align: right;
+}
+
+body.rtl .filament-tables-table th,
+body.rtl .filament-tables-table td {
+    text-align: right;
+}

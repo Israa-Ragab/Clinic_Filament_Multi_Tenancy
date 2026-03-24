@@ -1,0 +1,47 @@
+{
+    "Doctor": "طبيب",
+    "Doctors": "الأطباء",
+    "Patient": "مريض",
+    "Patients": "المرضى",
+    "Clinic": "العيادة",
+    "Specialty": "التخصص",
+    "Specialties": "التخصصات",
+    "Service": "الخدمة",
+    "Services": "الخدمات",
+    "Appointments" :"الحجوزات",
+    "Payments" : "المدفوعات", "Payment" : "دفع",
+     "Appointment" :"حجز",
+
+    "Full Name": "الاسم الكامل",
+    "National ID" :"الرقم القومي",
+    "Email": "البريد الإلكتروني",
+    "Password" :"الرقم السري",
+    "Phone": "رقم الهاتف",
+    "Address" : "العنوان",
+    "Gender" : "النوع",
+    "Birth Date" : "تاريخ الميلاد",
+    "Created By" :"بواسطة",
+    "Special Case" :"حالة نادرة ",
+    "Special Cases Only":"حالة نادرة فقط ",
+
+    "doctors.description" : "أدخل بيانات الطبيب الشخصية وبيانات تسجيل الدخول.",
+    
+    "User Details": "بيانات المستخدم",
+    "Account Information": "بيانات الحساب",
+    "Professional Information": "البيانات المهنية",
+    "Specialties & Services": "التخصصات والخدمات",
+     "Doctor Specialty": "تخصص الطبيب",
+    "License Number": "رقم الترخيص",
+    "Active Status": "الحالة نشطة",
+
+    "Service Price": "سعر الخدمة",
+    "Service Time": "مدة الخدمة",
+    "Add New Service": "إضافة خدمة جديدة",
+
+    "Edit": "تعديل",
+    "Delete": "حذف",
+
+    "EGP": "جنيه"
+
+
+}

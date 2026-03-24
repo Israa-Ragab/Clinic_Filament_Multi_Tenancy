@@ -1,0 +1,33 @@
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+body.rtl .layout-menu {
+    right: 0;
+    left: auto;
+}
+
+body.rtl .layout-page {
+    margin-right: 260px; 
+    margin-left:  -260px;
+}
+
+body.rtl .layout-navbar {
+    left: 0;
+}
+
+body.rtl .dropdown-menu {
+    text-align: right;
+}
+
+body.rtl .menu-toggle::after {
+    transform: rotate(180deg);
+}
+
+.layout-menu-rtl .layout-menu {
+    right: 0;
+    left: auto;
+}
+
+

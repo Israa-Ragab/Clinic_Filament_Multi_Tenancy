@@ -1,0 +1,40 @@
+{
+    "Doctor": "Doctor",
+    "Doctors": "Doctors",
+    "Patient": "Patient",
+    "Patients": "Patients",
+    "Clinic": "Clinic",
+    "Specialty": "Specialty",
+    "Specialties": "Specialties",
+    "Service": "Service",
+    "Services": "Services",
+
+    "Full Name": "Full Name",
+    "National ID" :"National ID" ,
+    "Email": "Email",
+    "Password": "Password",
+    "Phone": "Phone",
+    "Address" : "Address",
+    "Gender" : "Gender",
+    "Birth Date" :"Birth Date",
+    "Created By" :"Created By",
+    "Special Case" :"Special Case",
+    "Special Cases Only":"Special Cases Only",
+
+    "doctors.description" : "Enter the doctor personal and login details.",
+    "Account Information": "Account Information",
+    "Professional Information": "Professional Information",
+    "Specialties & Services": "Specialties & Services",
+
+    "License Number": "License Number",
+    "Active Status": "Active Status",
+
+    "Service Price": "Service Price",
+    "Service Time": "Service Time",
+    "Add New Service": "Add New Service",
+
+    "Edit": "Edit",
+    "Delete": "Delete",
+
+    "EGP": "EGP"
+}
